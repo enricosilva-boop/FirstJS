@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Detector de Humor</title>
+ <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Como você está hoje?</h1>
+    <input type="text" id="humor" placeholder="Digite seu humor">
+    <button onclick="verificarHumor()">
+        Verificar
+    </button>
+    <p id="resultado"></p>
+
+    <script>
+        function verificarHumor() {
+            let estado =
+            document.getElementById("humor").value;
+
+            if ( estado == "com fome") {
+
+                document.getElementById("resultado").innerHTML =
+                "Vamos comer!🍕🍔";
+
+            }
+
+            else if (estado == "triste") {
+
+                document.getElementById("resultado").innerHTML =
+                "Vai ficar tudo bem 🥺💙";
+
+            }
+
+            else if (estado == "cansado") {
+
+                document.getElementById("resultado").innerHTML =
+                "Vamos relaxar💆‍♂️🧘‍♂️";
+
+            }
+
+            else {
+
+                document.getElementById("resultado").innerHTML =
+                "Interessante 🤔";
+
+            }
+
+        }
+    
+    
+    </script>
+
+<audio autoplay>
+<source src="YTDown_YouTube_Crystal-Waters-Gypsy-Woman-Slowed-Reverb_Media_NyD7Yjt39CI_009_128k.mp3">
+</audio>
+
+</body>
+</html>
